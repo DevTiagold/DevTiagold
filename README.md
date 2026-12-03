@@ -14,7 +14,7 @@ Gosto de explorar novas tecnologias e transformar ideias em projetos, combinando
 
 - 🎓 Engenheiro de Computação — **INATEL**
 - ⚡ Técnico em Eletrônica com ênfase em Automação Industrial — **ETE FMC**
-- 💻 Interesse em **Desenvolvimento de Software e Front-end**
+- 💻 Interesse em **Desenvolvimento de Software Front&Backend**
 - 🥽 Desenvolvimento de aplicações em **Realidade Aumentada**
 - 🎮 Experiência com **Unity e desenvolvimento 3D**
 - 📚 Sempre explorando novas tecnologias e ferramentas
