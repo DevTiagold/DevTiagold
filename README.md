@@ -117,49 +117,6 @@ Meu objetivo é transformar problemas reais em **soluções tecnológicas funcio
 
 ---
 
-## 🚀 Projetos e experiências
-
-### 🥽 Alooz AR — Realidade Aumentada
-
-Desenvolvimento de uma aplicação de Realidade Aumentada utilizando **Unity, C# e AR Foundation**, voltada à visualização e personalização de elementos tridimensionais em ambientes reais.
-
-**Funcionalidades trabalhadas:**
-
-- Posicionamento e manipulação de objetos 3D.
-- Visualização de materiais e efeitos de iluminação.
-- Personalização de cores e componentes.
-- Desenvolvimento de interfaces interativas para Android.
-
-**Stack:** `Unity` `C#` `AR Foundation` `Blender` `Android`
-
-### 🌐 Sistemas Web e Aplicações Full Stack
-
-Desenvolvimento de aplicações utilizando arquiteturas modernas de Front-end e Back-end, integração de APIs REST, persistência de dados e testes automatizados.
-
-**Stack:** `React` `TypeScript` `Python` `FastAPI` `PostgreSQL` `Docker`
-
-### 🔄 Sistemas Distribuídos e Qualidade de Software
-
-Experiência prática com desenvolvimento colaborativo, integração contínua, versionamento, testes e ambientes de execução conteinerizados.
-
-**Stack:** `GitHub Actions` `Pytest` `Vitest` `Playwright` `Docker` `Git`
-
----
-
-## 🎯 Áreas de interesse
-
-- Engenharia e arquitetura de software
-- Desenvolvimento Full Stack
-- Sistemas distribuídos
-- Comunicação em tempo real
-- Realidade Aumentada e Realidade Misturada
-- DevOps e integração contínua
-- Inteligência Artificial aplicada ao desenvolvimento
-- Eletrônica e automação industrial
-- Modelagem 3D e UI/UX
-
----
-
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
