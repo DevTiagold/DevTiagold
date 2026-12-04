@@ -137,36 +137,6 @@ Meu objetivo é transformar problemas reais em **soluções tecnológicas funcio
 
 </div>
 
-### 📈 Atividade de contribuições
-
-<div align="center">
-
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=DevTiagold&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-## 📫 Entre em contato
-
-<div align="center">
-
-  <a href="https://www.linkedin.com/in/tiago-augusto-81447b2ba/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-
-  <a href="https://wa.me/5535984124709">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
-  </a>
-
-  <a href="https://github.com/DevTiagold">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-
-</div>
-
----
-
 <div align="center">
 
   <img src="https://komarev.com/ghpvc/?username=DevTiagold&color=0e75b6&style=flat-square&label=Visitantes+do+perfil"/>
