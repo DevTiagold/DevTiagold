@@ -1,23 +1,46 @@
-# Olá! Eu sou o Tiago Augusto 👋
 
-### 👨‍💻 Engenheiro de Computação | Desenvolvedor | Front-end | Realidade Aumentada
+<h1 align="center">Olá, eu sou o Tiago Augusto! 👋</h1>
 
-Sou **Engenheiro de Computação formado pelo INATEL** e **Técnico em Eletrônica com ênfase em Automação Industrial pela ETE FMC**.
+<h3 align="center">
+  Engenheiro de Computação | Desenvolvedor Full Stack | Realidade Aumentada
+</h3>
 
-Tenho interesse em diferentes áreas da tecnologia, especialmente **desenvolvimento Front-end, desenvolvimento de software, Realidade Aumentada, aplicações imersivas, sistemas distribuídos e automação**.
+<p align="center">
+  Engenharia, tecnologia e criatividade transformando ideias em soluções.
+</p>
 
-Gosto de explorar novas tecnologias e transformar ideias em projetos, combinando **software, interfaces, modelagem 3D e interação com ambientes reais**.
+<p align="center">
+  <a href="https://www.linkedin.com/in/tiago-augusto-81447b2ba/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://wa.me/5535984124709">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+  </a>
+  <a href="https://github.com/DevTiagold">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-## 🚀 Sobre mim
+## 👨‍💻 Sobre mim
 
-- 🎓 Engenheiro de Computação — **INATEL**
-- ⚡ Técnico em Eletrônica com ênfase em Automação Industrial — **ETE FMC**
-- 💻 Interesse em **Desenvolvimento de Software Front&Backend**
-- 🥽 Desenvolvimento de aplicações em **Realidade Aumentada**
-- 🎮 Experiência com **Unity e desenvolvimento 3D**
-- 📚 Sempre explorando novas tecnologias e ferramentas
+Sou **Engenheiro de Computação pelo INATEL** e **Técnico em Eletrônica com ênfase em Automação Industrial pela ETE FMC**.
+
+Atuo com tecnologia e desenvolvimento de soluções, explorando desde **aplicações web e sistemas distribuídos até Realidade Aumentada, modelagem 3D e automação**.
+
+Tenho experiência com tecnologias de Front-end e Back-end, construção de APIs, bancos de dados, testes automatizados e ferramentas de desenvolvimento colaborativo.
+
+Meu objetivo é transformar problemas reais em **soluções tecnológicas funcionais, eficientes e intuitivas**, conectando engenharia, software e criatividade.
+
+- 🎓 Engenharia de Computação — **INATEL**
+- ⚡ Eletrônica e Automação Industrial — **ETE FMC**
+- 💻 Desenvolvimento Full Stack
+- 🗄️ Bancos de dados relacionais e APIs REST
+- 🧪 Testes automatizados e integração contínua
+- 🥽 Realidade Aumentada e aplicações imersivas
+- 🎨 Modelagem 3D e interfaces interativas
+- 📚 Aprendizado contínuo em engenharia de software e DevOps
 
 ---
 
@@ -25,81 +48,163 @@ Gosto de explorar novas tecnologias e transformar ideias em projetos, combinando
 
 ### 🌐 Front-end
 
-<div>
-  <img align="center" alt="HTML5" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  &nbsp;
-  <img align="center" alt="CSS3" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  &nbsp;
-  <img align="center" alt="JavaScript" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,vite,tailwind" />
 </div>
 
-### 💻 Linguagens
+### 💻 Linguagens e Back-end
 
-<div>
-  <img align="center" alt="Python" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  &nbsp;
-  <img align="center" alt="CSharp" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  &nbsp;
-  <img align="center" alt="C++" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg">
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,cs,cpp" />
 </div>
 
-### 🥽 3D & Realidade Aumentada
+<br>
 
-<div>
-  <img align="center" alt="Unity" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg">
-  &nbsp;
-  <img align="center" alt="Blender" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/blender/blender-original.svg">
-  &nbsp;
-  <img align="center" alt="Android" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg">
+![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square&logo=fastapi&logoColor=white)
+
+### 🗄️ Banco de dados
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=postgres" />
 </div>
 
-### ⚙️ Ferramentas & Tecnologias
+<br>
 
-<div>
-  <img align="center" alt="Git" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-  &nbsp;
-  <img align="center" alt="GitHub" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg">
-  &nbsp;
-  <img align="center" alt="VS Code" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg">
-  &nbsp;
-  <img align="center" alt="Arduino" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg">
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Alembic](https://img.shields.io/badge/Alembic-333333?style=flat-square&logo=python&logoColor=white)
+
+### 🧪 Testes e qualidade de software
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=vitest" />
+</div>
+
+<br>
+
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
+![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white)
+![Biome](https://img.shields.io/badge/Biome-60A5FA?style=flat-square&logo=biome&logoColor=white)
+
+### ⚙️ DevOps e ferramentas de desenvolvimento
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vscode,npm" />
+</div>
+
+<br>
+
+![Poetry](https://img.shields.io/badge/Poetry-60A5FA?style=flat-square&logo=poetry&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+### 🥽 Realidade Aumentada e desenvolvimento 3D
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=unity,blender,androidstudio" />
+</div>
+
+<br>
+
+![AR Foundation](https://img.shields.io/badge/AR_Foundation-222222?style=flat-square&logo=unity&logoColor=white)
+![UI Toolkit](https://img.shields.io/badge/UI_Toolkit-222222?style=flat-square&logo=unity&logoColor=white)
+![ARCore](https://img.shields.io/badge/ARCore-4285F4?style=flat-square&logo=google&logoColor=white)
+
+### ⚡ Eletrônica e automação
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=arduino,cpp" />
 </div>
 
 ---
 
-## 💡 Áreas de interesse
+## 🚀 Projetos e experiências
 
-`Front-end` • `Desenvolvimento Web` • `Realidade Aumentada` • `Realidade Misturada` • `Unity` • `Desenvolvimento de Software` • `Sistemas Distribuídos` • `Automação Industrial` • `Modelagem 3D` • `UI/UX`
+### 🥽 Alooz AR — Realidade Aumentada
+
+Desenvolvimento de uma aplicação de Realidade Aumentada utilizando **Unity, C# e AR Foundation**, voltada à visualização e personalização de elementos tridimensionais em ambientes reais.
+
+**Funcionalidades trabalhadas:**
+
+- Posicionamento e manipulação de objetos 3D.
+- Visualização de materiais e efeitos de iluminação.
+- Personalização de cores e componentes.
+- Desenvolvimento de interfaces interativas para Android.
+
+**Stack:** `Unity` `C#` `AR Foundation` `Blender` `Android`
+
+### 🌐 Sistemas Web e Aplicações Full Stack
+
+Desenvolvimento de aplicações utilizando arquiteturas modernas de Front-end e Back-end, integração de APIs REST, persistência de dados e testes automatizados.
+
+**Stack:** `React` `TypeScript` `Python` `FastAPI` `PostgreSQL` `Docker`
+
+### 🔄 Sistemas Distribuídos e Qualidade de Software
+
+Experiência prática com desenvolvimento colaborativo, integração contínua, versionamento, testes e ambientes de execução conteinerizados.
+
+**Stack:** `GitHub Actions` `Pytest` `Vitest` `Playwright` `Docker` `Git`
 
 ---
 
-## 📊 GitHub Stats
+## 🎯 Áreas de interesse
+
+- Engenharia e arquitetura de software
+- Desenvolvimento Full Stack
+- Sistemas distribuídos
+- Comunicação em tempo real
+- Realidade Aumentada e Realidade Misturada
+- DevOps e integração contínua
+- Inteligência Artificial aplicada ao desenvolvimento
+- Eletrônica e automação industrial
+- Modelagem 3D e UI/UX
+
+---
+
+## 📊 Estatísticas do GitHub
 
 <div align="center">
 
-<a href="https://github.com/DevTiagold">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=DevTiagold&show_icons=true&theme=blue-green&include_all_commits=true&count_private=true"/>
-</a>
+  <a href="https://github.com/DevTiagold">
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=DevTiagold&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true"/>
+  </a>
 
-<a href="https://github.com/DevTiagold">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevTiagold&layout=compact&langs_count=8&theme=blue-green"/>
-</a>
+  <a href="https://github.com/DevTiagold">
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevTiagold&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+  </a>
+
+</div>
+
+<div align="center">
+
+  <img src="https://streak-stats.demolab.com?user=DevTiagold&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+### 📈 Atividade de contribuições
+
+<div align="center">
+
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=DevTiagold&theme=tokyo-night&hide_border=true"/>
 
 </div>
 
 ---
 
-## 📫 Contato
+## 📫 Entre em contato
 
-<div>
+<div align="center">
 
-<a href="http://wa.me/+55(35)98412-4709" target="_blank">
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
-</a>
+  <a href="https://www.linkedin.com/in/tiago-augusto-81447b2ba/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 
-<a href="" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-</a>
+  <a href="https://wa.me/5535984124709">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+  </a>
+
+  <a href="https://github.com/DevTiagold">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 
 </div>
 
@@ -107,6 +212,10 @@ Gosto de explorar novas tecnologias e transformar ideias em projetos, combinando
 
 <div align="center">
 
-### 🚀 Tecnologia, criatividade e desenvolvimento transformando ideias em projetos.
+  <img src="https://komarev.com/ghpvc/?username=DevTiagold&color=0e75b6&style=flat-square&label=Visitantes+do+perfil"/>
+
+  <h3>🚀 Engenharia, tecnologia e criatividade transformando ideias em soluções.</h3>
+
+  <i>Sempre aprendendo, desenvolvendo e explorando novas possibilidades.</i>
 
 </div>
