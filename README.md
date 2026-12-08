@@ -1,12 +1,8 @@
 
 <h1 align="center">Olá, eu sou o Tiago Augusto! 👋</h1>
 
-<h3 align="center">
-  Engenheiro de Computação | Desenvolvedor Full Stack | Realidade Aumentada
-</h3>
-
 <p align="center">
-  Engenharia, tecnologia e criatividade transformando ideias em soluções.
+  Engenheiro de Computação | Desenvolvedor Full Stack
 </p>
 
 <p align="center">
@@ -16,133 +12,51 @@
   <a href="https://wa.me/5535984124709">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
   </a>
-  <a href="https://github.com/DevTiagold">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
 </p>
 
 ---
 
-## 👨‍💻 Sobre mim
+## Sobre mim
 
-Sou **Engenheiro de Computação pelo INATEL** e **Técnico em Eletrônica com ênfase em Automação Industrial pela ETE FMC**.
+Engenheiro de Computação pelo **INATEL** e Técnico em Eletrônica com ênfase em Automação Industrial pela **ETE FMC**.
 
-Atuo com tecnologia e desenvolvimento de soluções, explorando desde **aplicações web e sistemas distribuídos até Realidade Aumentada, modelagem 3D e automação**.
-
-Tenho experiência com tecnologias de Front-end e Back-end, construção de APIs, bancos de dados, testes automatizados e ferramentas de desenvolvimento colaborativo.
-
-Meu objetivo é transformar problemas reais em **soluções tecnológicas funcionais, eficientes e intuitivas**, conectando engenharia, software e criatividade.
-
-- 🎓 Engenharia de Computação — **INATEL**
-- ⚡ Eletrônica e Automação Industrial — **ETE FMC**
-- 💻 Desenvolvimento Full Stack
-- 🗄️ Bancos de dados relacionais e APIs REST
-- 🧪 Testes automatizados e integração contínua
-- 🥽 Realidade Aumentada e aplicações imersivas
-- 🎨 Modelagem 3D e interfaces interativas
-- 📚 Aprendizado contínuo em engenharia de software e DevOps
+Atuo com desenvolvimento de software, explorando aplicações Full Stack, sistemas distribuídos, Realidade Aumentada e automação.
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+## Tecnologias
 
-### 🌐 Front-end
+**Linguagens de programação**
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,vite,tailwind" />
-</div>
+<img src="https://skillicons.dev/icons?i=js,ts,python,cs,cpp" />
 
-### 💻 Linguagens e Back-end
+**Desenvolvimento Web**
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,cs,cpp" />
-</div>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vue,tailwind,vite,nodejs,fastapi,postgres" />
 
-<br>
+**Ferramentas e qualidade de software**
 
-![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square&logo=fastapi&logoColor=white)
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vitest" />
 
-### 🗄️ Banco de dados
+**Realidade Aumentada, 3D e automação**
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=postgres" />
-</div>
+<img src="https://skillicons.dev/icons?i=unity,blender,arduino" />
 
-<br>
+**Conhecimentos complementares**
 
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Alembic](https://img.shields.io/badge/Alembic-333333?style=flat-square&logo=python&logoColor=white)
+`REST APIs` `SQL` `CI/CD` `WebRTC` `LiveKit` `Pytest` `Playwright` `AR Foundation`
 
-### 🧪 Testes e qualidade de software
+---
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=vitest" />
-</div>
+## GitHub Stats
 
-<br>
-
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
-![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white)
-![Biome](https://img.shields.io/badge/Biome-60A5FA?style=flat-square&logo=biome&logoColor=white)
-
-### ⚙️ DevOps e ferramentas de desenvolvimento
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vscode,npm" />
-</div>
-
-<br>
-
-![Poetry](https://img.shields.io/badge/Poetry-60A5FA?style=flat-square&logo=poetry&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-### 🥽 Realidade Aumentada e desenvolvimento 3D
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=unity,blender,androidstudio" />
-</div>
-
-<br>
-
-![AR Foundation](https://img.shields.io/badge/AR_Foundation-222222?style=flat-square&logo=unity&logoColor=white)
-![UI Toolkit](https://img.shields.io/badge/UI_Toolkit-222222?style=flat-square&logo=unity&logoColor=white)
-![ARCore](https://img.shields.io/badge/ARCore-4285F4?style=flat-square&logo=google&logoColor=white)
-
-### ⚡ Eletrônica e automação
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=arduino,cpp" />
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=DevTiagold&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevTiagold&layout=compact&theme=tokyonight&hide_border=true"/>
 </div>
 
 ---
 
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-
-  <a href="https://github.com/DevTiagold">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=DevTiagold&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true"/>
-  </a>
-
-  <a href="https://github.com/DevTiagold">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevTiagold&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
-  </a>
-
-</div>
-
-<div align="center">
-
-  <img src="https://streak-stats.demolab.com?user=DevTiagold&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-<div align="center">
-
-  <img src="https://komarev.com/ghpvc/?username=DevTiagold&color=0e75b6&style=flat-square&label=Visitantes+do+perfil"/>
-
-  <h3>🚀 Engenharia, tecnologia e criatividade transformando ideias em soluções.</h3>
-
-  <i>Sempre aprendendo, desenvolvendo e explorando novas possibilidades.</i>
-
-</div>
+<p align="center">
+  <i>Engenharia, tecnologia e criatividade.</i>
+</p>
