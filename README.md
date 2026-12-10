@@ -49,12 +49,14 @@ Atuo com desenvolvimento de software, explorando aplicações Full Stack, sistem
 ---
 
 
+
 ## GitHub Stats
 
 <div align="center">
-  <img height="160" src="https://github-stats-extended.vercel.app/api?username=DevTiagold&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs?username=DevTiagold&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="160" src="./profile/stats.svg" alt="GitHub Stats"/>
+  <img height="160" src="./profile/top-langs.svg" alt="Top Languages"/>
 </div>
+
 
 
 ---
